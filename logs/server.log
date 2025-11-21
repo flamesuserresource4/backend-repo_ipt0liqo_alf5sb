@@ -1,0 +1,36 @@
+INFO:     Will watch for changes in these directories: ['/home/workspace']
+INFO:     Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
+INFO:     Started reloader process [154] using StatReload
+INFO:     Started server process [156]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     172.20.0.1:47732 - "HEAD / HTTP/1.1" 405 Method Not Allowed
+INFO:     172.20.0.1:43390 - "GET /users HTTP/1.1" 200 OK
+INFO:     172.20.0.1:43396 - "GET /users HTTP/1.1" 200 OK
+INFO:     172.20.0.1:43390 - "GET /products HTTP/1.1" 200 OK
+INFO:     172.20.0.1:43396 - "GET /products HTTP/1.1" 200 OK
+INFO:     172.20.0.1:43390 - "GET /pets HTTP/1.1" 200 OK
+INFO:     172.20.0.1:43396 - "GET /pets HTTP/1.1" 200 OK
+INFO:     172.20.0.1:43400 - "GET /conversations?user_a=6920aedb2cd92ec63fd9d0c9&user_b=6920aedb2cd92ec63fd9d0c9 HTTP/1.1" 200 OK
+INFO:     172.20.0.1:43416 - "GET /conversations?user_a=6920aedb2cd92ec63fd9d0c9&user_b=6920aedb2cd92ec63fd9d0c9 HTTP/1.1" 200 OK
+INFO:     172.20.0.1:43390 - "GET /feed HTTP/1.1" 200 OK
+INFO:     172.20.0.1:43396 - "GET /feed HTTP/1.1" 200 OK
+INFO:     172.20.0.1:43666 - "GET /users HTTP/1.1" 200 OK
+INFO:     172.20.0.1:43670 - "GET /users HTTP/1.1" 200 OK
+INFO:     172.20.0.1:43666 - "GET /products HTTP/1.1" 200 OK
+INFO:     172.20.0.1:43670 - "GET /products HTTP/1.1" 200 OK
+INFO:     172.20.0.1:43666 - "GET /pets HTTP/1.1" 200 OK
+INFO:     172.20.0.1:43672 - "GET /conversations?user_a=6920aedb2cd92ec63fd9d0c9&user_b=6920aedb2cd92ec63fd9d0c9 HTTP/1.1" 200 OK
+INFO:     172.20.0.1:43670 - "GET /pets HTTP/1.1" 200 OK
+INFO:     172.20.0.1:43666 - "GET /feed HTTP/1.1" 200 OK
+INFO:     172.20.0.1:43670 - "GET /feed HTTP/1.1" 200 OK
+INFO:     172.20.0.1:43680 - "GET /conversations?user_a=6920aedb2cd92ec63fd9d0c9&user_b=6920aedb2cd92ec63fd9d0c9 HTTP/1.1" 200 OK
+INFO:     172.20.0.1:54108 - "GET /users HTTP/1.1" 200 OK
+INFO:     172.20.0.1:54102 - "GET /users HTTP/1.1" 200 OK
+INFO:     172.20.0.1:54108 - "GET /products HTTP/1.1" 200 OK
+INFO:     172.20.0.1:54102 - "GET /products HTTP/1.1" 200 OK
+INFO:     172.20.0.1:54108 - "GET /pets HTTP/1.1" 200 OK
+INFO:     172.20.0.1:54102 - "GET /pets HTTP/1.1" 200 OK
+INFO:     172.20.0.1:51066 - "GET /conversations?user_a=6920aedb2cd92ec63fd9d0c9&user_b=6920aedb2cd92ec63fd9d0c9 HTTP/1.1" 200 OK
+INFO:     172.20.0.1:54108 - "GET /feed HTTP/1.1" 200 OK
+INFO:     172.20.0.1:54102 - "GET /feed HTTP/1.1" 200 OK
